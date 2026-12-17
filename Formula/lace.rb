@@ -13,25 +13,25 @@
 class Lace < Formula
   desc "Infrastructure authoring, plan/apply runs, and registry access for Lace"
   homepage "https://lace.cloud"
-  version "2.78.0"
+  version "2.79.0"
   # Not an SPDX-expressible license: apps/cli/internal/kernel/legal/LICENSE.txt is proprietary.
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://releases.lace.cloud/lace-cli-darwin-arm64-v2.78.0"
-      sha256 "7f58a01895130f7abe596de0236f134c9754959c1c12aae2ea63e10f21542e88"
+      url "https://releases.lace.cloud/lace-cli-darwin-arm64-v2.79.0"
+      sha256 "6e5e886954c3e9e2ce7cf82c4ce55b31cd0d50358f0cc4cdddc58937718b4b35"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://releases.lace.cloud/lace-cli-linux-amd64-v2.78.0"
-      sha256 "14ae7d83418483dc9ada7ce1de295fd47406a9e2e997cf34732495892329aaeb"
+      url "https://releases.lace.cloud/lace-cli-linux-amd64-v2.79.0"
+      sha256 "fa59f8c6a7cdd7d729cc99f739c62cb4dceee3a6b3bfcc0e6c0bb630938091b6"
     end
     on_arm do
-      url "https://releases.lace.cloud/lace-cli-linux-arm64-v2.78.0"
-      sha256 "1f5a2ee4fcaf5b5a2d1f7834546e5e312aa24e00999a17b016bb8bb7a6a0f84b"
+      url "https://releases.lace.cloud/lace-cli-linux-arm64-v2.79.0"
+      sha256 "a5b286ab75cd84ce5f0646539b8d541726f8abdcf0306aaa85d4243b86881967"
     end
   end
 
